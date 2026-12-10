@@ -1,0 +1,15 @@
+# The image needs requirements.txt, app/ and docs/ only.
+.env
+.env.*
+.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+elasticsearch/
+eval/
+.github/
+.vscode/
+.idea/
+.DS_Store
